@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none">
+  <rect width="200" height="150" fill="#eef2f7"/>
+  <rect x="60" y="40" width="80" height="70" rx="4" fill="#dde4ed"/>
+  <circle cx="100" cy="65" r="20" fill="#0d9488" opacity="0.3"/>
+  <text x="100" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b7c8f">Product Image</text>
+</svg>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="John Ventures shipping and returns policy — delivery information, return conditions, and refund procedures.">
+  <title>Shipping & Returns | John Ventures</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/legal.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="legal" data-base="../">
+  <header class="site-header" id="site-header"></header>
+
+  <main class="legal-page">
+    <div class="container legal-document">
+      <header class="legal-document__header">
+        <h1>Shipping &amp; Returns</h1>
+        <p class="legal-document__meta">Effective date: 1 June 2025 &nbsp;·&nbsp; John Ventures</p>
+      </header>
+
+      <p>This policy explains how we handle shipping, delivery, returns, and refunds for orders placed with John Ventures. By placing an order, you agree to the terms outlined below.</p>
+
+      <ol class="legal-list">
+        <li>
+          <div class="legal-section">
+            <div class="legal-section-title">Shipping and delivery</div>
+            <p>We ship orders across India through trusted logistics partners. Delivery timelines, shipping charges, and carrier details are confirmed in your order quotation before the order is accepted. Orders are typically processed within 1–3 business days after payment confirmation, though bulk or high-volume orders may require additional processing time.</p>
+            <p>Shipping costs are calculated based on product weight, dimensions, and delivery location. Once your order has been dispatched, we will share tracking information by email or phone where available.</p>
+          </div>
+        </li>
+        <li>
+          <div class="legal-section">
+            <div class="legal-section-title">Returns</div>
+            <p>We accept returns where the product received is damaged, defective, incorrect, or materially different from what was ordered. To be eligible, a return request must be raised within 7 days of delivery, and the product must be unused, uninstalled, and returned in its original packaging with all accessories and tags intact.</p>
+            <p>The following items are generally not eligible for return:</p>
+            <ul class="legal-sublist">
+              <li>Beauty and personal care products that have been opened or used</li>
+              <li>Custom, made-to-order, or specially procured products</li>
+              <li>Products damaged due to misuse, improper handling, or unauthorised modification</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="legal-section">
+            <div class="legal-section-title">Return process</div>
+            <p>To initiate a return, contact us at <a href="#" data-config-href="email" data-config="email"></a> with your order details and a description of the issue. If your return is approved, we will provide instructions for sending the product back. Refunds or replacements are typically processed within 7–10 business days after we receive and inspect the returned item.</p>
+          </div>
+        </li>
+        <li>
+          <div class="legal-section">
+            <div class="legal-section-title">Refunds</div>
+            <p>Approved refunds are issued to the original payment method within 7–10 business days. Shipping charges are non-refundable unless the return is due to our error, such as sending the wrong or a defective product.</p>
+          </div>
+        </li>
+        <li>
+          <div class="legal-section">
+            <div class="legal-section-title">B2B and wholesale orders</div>
+            <p>Returns for B2B and wholesale orders may be subject to separate terms as stated in your quotation or purchase agreement. Please refer to your order documentation or contact us for order-specific return arrangements.</p>
+          </div>
+        </li>
+        <li>
+          <div class="legal-section">
+            <div class="legal-section-title">Contact</div>
+            <p>For shipping or return questions, contact us at <a href="#" data-config-href="email" data-config="email"></a> or <span data-config="phone"></span>.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    document.querySelectorAll("[data-config-href]").forEach((el) => {
+      const key = el.dataset.configHref;
+      if (SITE_CONFIG[key]) el.href = "mailto:" + SITE_CONFIG[key];
+    });
+  </script>
+</body>
+</html>
